@@ -42,29 +42,6 @@ It allows users to add developers, view a list of developers, and search/filter 
 
 ---
 
-## 📁 Folder Structure
-
-```
-Developer Directory App
-│
-├── backend
-│   ├── server.js
-│   ├── developers.json
-│   └── package.json
-│
-├── frontend
-│   ├── src
-│   │   ├── components
-│   │   ├── App.jsx
-│   │   ├── main.jsx
-│   │   └── index.css
-│   ├── tailwind.config.js
-│   ├── postcss.config.js
-│   ├── vite.config.js
-│   └── package.json
-```
-
----
 
 ## ⚙️ Setup Instructions
 
@@ -133,27 +110,10 @@ http://localhost:5173
 
 **Name:** Swapnil Sonawane
 **Role:** Frontend / Full-Stack Developer
-**Email:** (Add your email here)
-**Joining Availability:** Immediate
+**Email:** sonawaneswapnil596@gmail.com
+
 
 ---
 
-## 📌 Hosting
 
-You can deploy this app on:
 
-* Frontend: Vercel / Netlify
-* Backend: Render / Railway / Cyclic
-
-After hosting, send the links to:
-📧 **[intern@talrn.com](mailto:intern@talrn.com)**
-
----
-
-If you want, I will now also:
-✅ Write backend `server.js`
-✅ Fix your Tailwind design
-✅ Add search filter logic
-✅ Prepare email message to send to Talrn
-
-Just reply: **NEXT STEP**
