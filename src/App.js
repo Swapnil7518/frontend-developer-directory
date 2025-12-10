@@ -9,7 +9,7 @@ function App() {
   const [filters, setFilters] = useState({ role: "", tech: "" });
 
   useEffect(() => {
-    fetch("http://localhost:5000/developers")
+    fetch("https://backend-developer-directory-1.onrender.com/developers")
       .then((res) => res.json())
       .then((data) => setDevelopers(data))
       .catch(() => toast.error("Failed to load developers!"));
