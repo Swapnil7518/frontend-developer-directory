@@ -18,7 +18,7 @@ function App() {
 const addDeveloper = async (developer) => {
   console.log("Sending developer:", developer); // <--- debug
   try {
-    const res = await fetch("http://localhost:5000/developers", {
+    const res = await fetch("https://backend-developer-directory-1.onrender.com/developers", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(developer),
